@@ -1541,3 +1541,334 @@ img {
         margin: 0 18px 40px;
     }
 }
+
+/* RANDOM TRAVEL QUOTE GENERATOR */
+
+.travel-inspiration {
+    text-align: center;
+    padding: 70px 20px;
+    background-color: #f5eee8;
+}
+
+.travel-inspiration h2 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#travel-quote {
+    font-size: 21px;
+    color: #555;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+.travel-inspiration button {
+background-color: #80513b;    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.travel-inspiration button:hover {
+    background-color: #80513b;
+}
+/* FIX EAT & EXPLORE FOOTER */
+
+body:has(.explore-way) footer {
+    max-width: 1100px;
+    width: calc(100% - 40px);
+    margin: 60px auto 0;
+    padding: 40px 0;
+    border-top: 1px solid #ddd;
+    box-sizing: border-box;
+}
+/* Updated Footer Navigation */
+
+.footer .social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer .social-links a {
+    color: inherit;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.footer .social-links a:hover {
+    text-decoration: underline;
+}
+/* Eat and Explore Travel Guides */
+
+#food-guide,
+#restaurants,
+#things-to-do,
+#top-attractions,
+#nightlife {
+    display: block;
+    background-color: #f5f8fc;
+    border: 1px solid #d5e0f0;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 25px auto;
+    width: 90%;
+    max-width: 1100px;
+    box-sizing: border-box;
+}
+
+#food-guide .eat-text,
+#restaurants .eat-text,
+#things-to-do .eat-text,
+#top-attractions .eat-text,
+#nightlife .eat-text {
+    width: 100%;
+    max-width: none;
+}
+
+#food-guide p,
+#restaurants p,
+#things-to-do p,
+#top-attractions p,
+#nightlife p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #333333;
+    margin-bottom: 12px;
+}
+/* Personalized Trip Results */
+
+#trip-result:not(:empty) {
+    background-color: #f5f8fc;
+    border: 1px solid #d5e0f0;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+#trip-result h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+#trip-result p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+    color: #333333;
+}
+
+#trip-result a {
+    display: inline-block;
+    margin-top: 15px;
+}
+/* FINAL WEBSITE READABILITY IMPROVEMENTS */
+
+.destination-card p,
+.travel-item p,
+.travel-style-card p,
+.inspiration-card p,
+.santorini-info p,
+.experience-card p,
+.quick-guide p,
+.more-card p,
+.eat-text p,
+.featured-large p,
+.featured-small p,
+.explore-grid p,
+.plan-intro p,
+.tip-card p,
+.feedback-intro p:first-of-type,
+.feedback-intro p:last-of-type,
+.trip-planner p,
+.wander-survey p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #444;
+}
+
+.destination-card h3,
+.travel-item h3,
+.travel-style-card h3,
+.inspiration-card h3,
+.experience-card h3,
+.more-card h3,
+.featured-large h3,
+.featured-small h3,
+.tip-card h3,
+.quick-guide h3 {
+    font-size: 18px;
+}
+
+.more-card p {
+    margin-bottom: 10px;
+}
+
+.feedback-form label,
+.trip-planner label {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.feedback-form input,
+.feedback-form select,
+.feedback-form textarea,
+.trip-planner input,
+.trip-planner select {
+    font-size: 16px;
+}
+
+.nav-links a {
+    font-size: 16px;
+}
+
+.footer-content p,
+.plan-intro small {
+    font-size: 14px;
+    color: #444;
+}
+
+.footer .social-links a {
+    color: #444;
+}
+/* HOVER EFFECTS AND ACCESSIBILITY */
+
+.destination-card a img {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.destination-card a:hover img {
+    transform: scale(1.03);
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+.start-button:hover,
+.black-button:hover,
+.button:hover,
+.start-planning-button:hover {
+    background-color: #333;
+}
+
+button {
+    cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #3568b8;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .destination-card a img {
+        transition: none;
+    }
+
+    .destination-card a:hover img {
+        transform: none;
+    }
+}
+/* RESPONSIVE EAT AND EXPLORE PAGE */
+
+@media (max-width: 1100px) {
+    .eat-section,
+    .featured,
+    .explore-way {
+        margin-left: 25px;
+        margin-right: 25px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .eat-hero img {
+        height: 350px;
+        filter: brightness(0.65);
+    }
+
+    .eat-hero-content h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .eat-hero-content p {
+        font-size: 16px;
+        margin: 20px auto;
+    }
+
+    .eat-section,
+    .eat-section.reverse {
+        flex-direction: column;
+        gap: 25px;
+        margin: 0 18px 35px;
+    }
+
+    .eat-section > img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .eat-text {
+        width: 100%;
+    }
+
+    .eat-text h2 {
+        font-size: 24px;
+    }
+
+    .featured,
+    .explore-way {
+        margin: 0 18px 35px;
+    }
+
+    .featured-grid,
+    .explore-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .featured-large img,
+    .featured-small img {
+        height: 220px;
+    }
+
+    .black-button,
+    .gray-button {
+        margin-bottom: 10px;
+    }
+
+    #food-guide,
+    #restaurants,
+    #things-to-do,
+    #top-attractions,
+    #nightlife {
+        padding: 20px;
+    }
+
+    .feedback-form {
+        margin-top: 0;
+    }
+
+    .trip-planner input,
+    .trip-planner select {
+        min-width: 0;
+    }
+}

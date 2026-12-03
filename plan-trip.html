@@ -5,6 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plan your next adventure with personalized destination recommendations, budgeting advice, packing tips, and travel resources.">
 
     <title>Wander Guide | Plan Your Trip</title>
     <link rel="stylesheet" href="style.css">
@@ -128,8 +129,8 @@
                 </div>
 
                 <div class="tip-card">
-                    <img src="images/travel-documents.jpg"
-                         alt="Passport and travel documents">
+<img src="images/travel-documents.png"                       
+  alt="Passport and travel documents">
 
                     <h3>Know Before You Go</h3>
 
@@ -168,10 +169,9 @@
 
             <form id="planning-form">
 
-                <label for="destination">Destination</label>
-                <input type="text" id="destination"
-                       placeholder="Where do you want to go?"
-                       required>
+                <label for="destination">Destination (Optional)</label>
+<input type="text" id="destination"
+       placeholder="Leave blank for a recommendation">
 
                 <label for="departure">Departure Date</label>
                 <input type="date" id="departure" required>
@@ -210,51 +210,109 @@
 
     <!-- FOOTER -->
     <footer class="footer">
-        <div class="footer-content">
-            <h3>Wander Guide</h3>
-            <p>Explore. Plan. Experience.</p>
+    <div class="footer-content">
+
+        <h3>Wander Guide</h3>
+
+        <p>Explore. Plan. Experience.</p>
+
+        <div class="social-links">
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="eat-explore.html">Eat &amp; Explore</a>
+            <a href="plan-trip.html">Plan Your Trip</a>
+            <a href="feedback.html">Feedback</a>
         </div>
-    </footer>
 
+    </div>
+</footer>
     <script>
-        const form = document.getElementById("planning-form");
-        const result = document.getElementById("trip-result");
+    const form = document.getElementById("planning-form");
+    const result = document.getElementById("trip-result");
 
-        form.addEventListener("submit", function(event) {
-            event.preventDefault();
+    form.addEventListener("submit", function(event) {
+        event.preventDefault();
 
-            const destination =
-                document.getElementById("destination").value;
-            const departure =
-                document.getElementById("departure").value;
-            const returnDate =
-                document.getElementById("return-date").value;
-            const budget =
-                document.getElementById("budget").value;
-            const activities =
-                document.getElementById("activities").value;
+        let destination =
+            document.getElementById("destination").value.trim();
 
-            if (returnDate < departure) {
-                result.textContent =
-                    "Your return date must be after your departure date.";
-                return;
-            }
+        const departure =
+            document.getElementById("departure").value;
 
-            result.replaceChildren();
+        const returnDate =
+            document.getElementById("return-date").value;
 
-            const heading = document.createElement("h3");
-            heading.textContent = "Your Trip Plan";
+        const budget =
+            document.getElementById("budget").value;
 
-            const summary = document.createElement("p");
-            summary.textContent =
-                `You're planning a trip to ${destination} ` +
-                `from ${departure} to ${returnDate}. ` +
-                `Your budget is ${budget}, and your preferred ` +
-                `travel style is ${activities}.`;
+        const activities =
+            document.getElementById("activities").value;
 
-            result.append(heading, summary);
+        if (returnDate <= departure) {
+            result.textContent =
+                "Your return date must be after your departure date.";
+            return;
+        }
+
+        let recommendation = "";
+        let budgetTip = "";
+
+        if (activities === "Relaxation & Beaches") {
+            recommendation = "Nassau, Bahamas";
+        } else if (activities === "Food & Culture") {
+            recommendation = "Amalfi Coast, Italy";
+        } else if (activities === "Adventure & Outdoors") {
+            recommendation = "Santorini, Greece";
+        } else {
+            recommendation = "Paris, France";
+        }
+
+        if (destination === "") {
+            destination = recommendation;
+        }
+
+        if (budget === "Under $1,000") {
+            budgetTip = "Consider a shorter trip, affordable accommodations, and free activities.";
+        } else if (budget === "$1,000 - $2,500") {
+            budgetTip = "Compare flight prices and look for affordable hotels and local restaurants.";
+        } else if (budget === "$2,500 - $5,000") {
+            budgetTip = "Consider comfortable accommodations, guided tours, and local experiences.";
+        } else {
+            budgetTip = "Explore premium accommodations, private tours, and unique experiences.";
+        }
+
+        result.replaceChildren();
+
+        const heading = document.createElement("h3");
+        heading.textContent = "Your Personalized Trip Plan";
+
+        const details = [
+            "Destination: " + destination,
+            "Departure Date: " + departure,
+            "Return Date: " + returnDate,
+            "Travel Budget: " + budget,
+            "Travel Interests: " + activities,
+            "Recommended Destination: " + recommendation,
+            "Budget Tip: " + budgetTip,
+            "Check actual flight and accommodation prices before booking."
+        ];
+
+        result.appendChild(heading);
+
+        details.forEach(function(detail) {
+            const paragraph = document.createElement("p");
+            paragraph.textContent = detail;
+            result.appendChild(paragraph);
         });
-    </script>
+
+        const guide = document.createElement("a");
+        guide.href = "destinations.html";
+        guide.textContent = "Explore Destination Guides";
+        guide.className = "start-button";
+
+        result.appendChild(guide);
+    });
+</script>
 
 </body>
 </html>

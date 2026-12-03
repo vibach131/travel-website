@@ -5,6 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Share your travel experiences, destination suggestions, and website feedback to help improve Wander Guide.">
 
     <title>Wander Guide | Feedback</title>
     <link rel="stylesheet" href="style.css">
@@ -37,25 +38,20 @@
         <section class="feedback-intro">
 
             <div>
-                <h1>Find Your Dream Destination</h1>
+               <h1>Share Your Travel Feedback</h1>
 
-                <p>
-                    Tell us about your travel style and preferences.
-                </p>
+<p>
+    Help us make Wander Guide better for every traveler.
+</p>
 
-                <p>
-                    Everyone has a different idea of the perfect
-                    vacation. Some travelers want to relax on a
-                    tropical beach, while others prefer exploring
-                    new cities, trying local foods, or experiencing
-                    outdoor adventures.
-                    Share your travel preferences below to help
-                    identify the types of destinations and
-                    experiences that interest you most.
-                    You can also use this form to suggest
-                    destinations or provide feedback about
-                    Wander Guide.
-                </p>
+<p>
+    We would love to hear about your travel experiences,
+    favorite destinations, and suggestions for improving
+    our website. Share your thoughts, ask questions,
+    or recommend destinations you would like to see
+    featured on Wander Guide. Your feedback helps us
+    create a more helpful and enjoyable travel experience.
+</p>
             </div>
 
             <img src="images/feedback-sunset.jpg"
@@ -66,8 +62,7 @@
         <!-- TRAVEL PREFERENCES FORM -->
         <section class="feedback-form">
 
-            <h2>Tell Us About Your Travel Style</h2>
-
+<h2>We Want to Hear From You</h2>
             <form id="feedback-form">
 
                 <div class="name-fields">
@@ -145,11 +140,22 @@
 
     <!-- FOOTER -->
     <footer class="footer">
-        <div class="footer-content">
-            <h3>Wander Guide</h3>
-            <p>Explore. Plan. Experience.</p>
+    <div class="footer-content">
+
+        <h3>Wander Guide</h3>
+
+        <p>Explore. Plan. Experience.</p>
+
+        <div class="social-links">
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="eat-explore.html">Eat &amp; Explore</a>
+            <a href="plan-trip.html">Plan Your Trip</a>
+            <a href="feedback.html">Feedback</a>
         </div>
-    </footer>
+
+    </div>
+</footer>
 
     <script>
         const feedbackForm =
@@ -161,9 +167,9 @@
         feedbackForm.addEventListener("submit", function(event) {
             event.preventDefault();
 
-            confirmation.textContent =
-                "Thank you for sharing your travel preferences! " +
-                "Your feedback has been entered on this page.";
+          confirmation.textContent =
+    "Thank you for completing the feedback form! " +
+    "To submit feedback, please use our website survey below.";
 
             feedbackForm.reset();
         });
